@@ -1,0 +1,69 @@
+/* ======================navbar================================================================= */
+a:hover {
+    background-color: gray;
+    border-radius: 10px;
+}
+
+.dropdown-menu {
+    background-color: gray;
+}
+
+input {
+    margin-right: 20px;
+}
+
+/* =================================================================================================== */
+
+/* ========================================cards=============================================================== */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+
+.card {
+
+    height: 500px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+.btn {
+    background-color: green;
+}
+content input {
+    padding: 3px;
+    border: 2px;
+    border-radius: 3px;
+    background-color: ;
+    color: red;
+}
+
+.socialicons {
+    background-color: gray;
+    padding: 15px;
+    text-align: center;
+}
+
+.socialicons a {
+    font-size: 30px;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+.fa-whatsapp {
+    color: green;
+}
+
+.fa-fcebook {
+    color: blue;
+}
+
+.fa-instagram {
+    color: purple;
+}
